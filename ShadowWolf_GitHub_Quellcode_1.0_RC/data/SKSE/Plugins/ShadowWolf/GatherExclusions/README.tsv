@@ -1,0 +1,3 @@
+# ShadowWolf: optional exclusions. One plugin filename and hexadecimal local FormID, separated by a tab.
+# Accepts reference, base object or cell FormIDs. Missing plugins are ignored.
+# No rule can bypass a safety check. Use separate .tsv files for compatibility patches.
