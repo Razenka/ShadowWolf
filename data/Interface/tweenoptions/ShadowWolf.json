@@ -1,0 +1,7 @@
+{
+  "papyrus_event": "ShadowWolf_OpenUI",
+  "menuName": "ShadowWolf",
+  "icon": "scroll",
+  "priority": 85,
+  "category": "bottom"
+}
