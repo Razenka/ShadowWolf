@@ -1,8 +1,0 @@
-ShadowWolf — code and dependency notices
-
-Project lead and mod author: Razenka. Development assistance: ChatGPT (OpenAI), including substantial generated code and UI contributions.
-The code marked GPL-3.0-or-later retains that license. See LICENSE.txt. Existing file-level notices remain in effect. This notice does not change the license of third-party resources or assert that all game data or artwork is covered by the GPL.
-
-CommonLibSSE-NG: https://github.com/alandtse/CommonLibSSE-NG — intended revision 94faaed0c60eddd8347767f2d4d29a97c93bde8c (v11.0.0). The original project xmake.lua is included. The actual shared dependency build revision and associated COPYING/EXCEPTIONS notices must still be confirmed. CLibUtil and Xbyak source paths are optional environment settings in that file; their actual use/versions and applicable notices remain to be confirmed.
-Magelight UI: https://github.com/Severause/MagelightUI — public API SDK, MIT, Copyright (c) 2026 Severause. The user-supplied header is included unchanged; upstream v1.11.0 license: https://github.com/Severause/MagelightUI/blob/v1.11.0/LICENSE. See licenses/MagelightUI-MIT.txt. The uploaded header has not been fully byte-compared with the upstream tag.
-Runtime requirements (obtained separately): SKSE64, Address Library, SkyUI, powerofthree's Papyrus Extender, Magelight UI. Compatible powerofthree's Tweaks with ToggleCollision Fix for the collision exception. No third-party mod DLLs are distributed here. Skyrim and its referenced native resources belong to their respective rights holders.

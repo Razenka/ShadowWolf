@@ -1,5 +1,0 @@
-# Plugin name	local hexadecimal FormID without load-order prefix	category
-# Allowed categories: raw_meat, raw_fish, cooked_meat, cooked_fish, dried_meat, creature_meat.
-# Only explicitly verified meat/fish ALCH food records, regardless of origin; no INGR, meals or plant food.
-Dragonborn.esm	03BD14	raw_meat
-Dragonborn.esm	03BD15	creature_meat
